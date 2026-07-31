@@ -1,0 +1,6 @@
+{
+  "name": "Devil Rashed - Developer Portfolio & App Hub",
+  "description": "Professional developer portfolio and Android APK / web app download center created by Devil Rashed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
